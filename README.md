@@ -3,7 +3,7 @@
 MATLAB codes for the numerical experiments in the following two papers:
 
 - **An Optimization Approach to Weight Collocation for Scattered Spherical Data**
-- **From Pólya's Conditions to a Complete Characterization of the $L^2$ Convergence of Hyperinterpolation on the Unit Sphere**
+- **From Pólya's Conditions to a Complete Characterization of the $L^2$ Convergence of Hyperinterpolation**
 
 Authors: Congpei An, Xiannan Hu, Xiaoming Yuan.
 
