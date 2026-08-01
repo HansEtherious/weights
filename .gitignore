@@ -1,0 +1,19 @@
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# MATLAB transient files
+*.asv
+*.m~
+
+# Generated numerical-experiment output
+/numerical_experiments/results/
+
+# Integral-equation implementation and experiment
+/integral_equation/
+/numerical_experiments/numerical_integral_equation.m
+
+# PDE implementation and experiment
+/partial_differential_equation/
+/numerical_experiments/numerical_galerkin_poisson.m

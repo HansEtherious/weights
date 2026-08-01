@@ -1,0 +1,162 @@
+[
+  {
+    "func_name": "franke",
+    "category": "renka",
+    "exact_integral": 9.95474164740918
+  },
+  {
+    "func_name": "renka2",
+    "category": "renka",
+    "exact_integral": 1.3962634015954636
+  },
+  {
+    "func_name": "renka3",
+    "category": "renka",
+    "exact_integral": 0.12928068737748541
+  },
+  {
+    "func_name": "renka4",
+    "category": "renka",
+    "exact_integral": 0.21810697429411291
+  },
+  {
+    "func_name": "renka5",
+    "category": "renka",
+    "exact_integral": 0.0415163763016441
+  },
+  {
+    "func_name": "zonal_P4",
+    "category": "zonal",
+    "exact_integral": 0
+  },
+  {
+    "func_name": "zonal_P8",
+    "category": "zonal",
+    "exact_integral": 0
+  },
+  {
+    "func_name": "zonal_P16",
+    "category": "zonal",
+    "exact_integral": 0
+  },
+  {
+    "func_name": "zonal_P32",
+    "category": "zonal",
+    "exact_integral": 0
+  },
+  {
+    "func_name": "zonal_P64",
+    "category": "zonal",
+    "exact_integral": 0
+  },
+  {
+    "func_name": "wave_L8",
+    "category": "wave",
+    "exact_integral": 1.5540802996802474
+  },
+  {
+    "func_name": "wave_L16",
+    "category": "wave",
+    "exact_integral": -0.22611873614477626
+  },
+  {
+    "func_name": "wave_L32",
+    "category": "wave",
+    "exact_integral": 0.21654475134778697
+  },
+  {
+    "func_name": "wave_L48",
+    "category": "wave",
+    "exact_integral": -0.20112860000837884
+  },
+  {
+    "func_name": "wave_L64",
+    "category": "wave",
+    "exact_integral": 0.18064669016939749
+  },
+  {
+    "func_name": "harmonic_Y16_16",
+    "category": "harmonic",
+    "exact_integral": 0
+  },
+  {
+    "func_name": "harmonic_Y16_8",
+    "category": "harmonic",
+    "exact_integral": 0
+  },
+  {
+    "func_name": "sobolev_a0p5",
+    "category": "sobolev",
+    "exact_integral": 8.3775804095727811
+  },
+  {
+    "func_name": "sobolev_a1",
+    "category": "sobolev",
+    "exact_integral": 6.2831853071795862
+  },
+  {
+    "func_name": "sobolev_a1p5",
+    "category": "sobolev",
+    "exact_integral": 5.026548245743669
+  },
+  {
+    "func_name": "sobolev_a2",
+    "category": "sobolev",
+    "exact_integral": 4.1887902047863905
+  },
+  {
+    "func_name": "sobolev_a3",
+    "category": "sobolev",
+    "exact_integral": 3.1415926535897931
+  },
+  {
+    "func_name": "sobolev_a4",
+    "category": "sobolev",
+    "exact_integral": 2.5132741228718345
+  },
+  {
+    "func_name": "cone",
+    "category": "sobolev",
+    "exact_integral": 6.2831853071795862
+  },
+  {
+    "func_name": "rational_a2",
+    "category": "rational",
+    "exact_integral": 6.9027845904464042
+  },
+  {
+    "func_name": "rational_a3",
+    "category": "rational",
+    "exact_integral": 4.3551721806072043
+  },
+  {
+    "func_name": "odd1",
+    "category": "odd",
+    "exact_integral": 0
+  },
+  {
+    "func_name": "odd2",
+    "category": "odd",
+    "exact_integral": 0
+  },
+  {
+    "func_name": "odd3",
+    "category": "odd",
+    "exact_integral": 0
+  },
+  {
+    "func_name": "bl_decay_L8",
+    "category": "bandlimited",
+    "exact_integral": 0
+  },
+  {
+    "func_name": "bl_decay_L16",
+    "category": "bandlimited",
+    "exact_integral": 0
+  },
+  {
+    "func_name": "bl_decay_L32",
+    "category": "bandlimited",
+    "exact_integral": 0
+  }
+]

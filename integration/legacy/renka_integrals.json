@@ -1,0 +1,27 @@
+[
+  {
+    "func_name": "franke",
+    "exact_integral": 9.95474164740918,
+    "notes": "Renka f1; reference value from prior registry"
+  },
+  {
+    "func_name": "renka2",
+    "exact_integral": 1.3962634015954636,
+    "notes": "Renka f2"
+  },
+  {
+    "func_name": "renka3",
+    "exact_integral": 0.12928068737748541,
+    "notes": "Renka f3"
+  },
+  {
+    "func_name": "renka4",
+    "exact_integral": 0.21810697429411291,
+    "notes": "Gaussian bump"
+  },
+  {
+    "func_name": "renka5",
+    "exact_integral": 0.0415163763016441,
+    "notes": "Gaussian bump (tighter)"
+  }
+]
